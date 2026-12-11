@@ -12,9 +12,7 @@
     <header class="site-header">
       <div class="container">
         <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-        <nav class="nav">
-          <a href="{{ '/technical-news/' | relative_url }}">Technical News</a>
-          <a href="{{ '/ideas/' | relative_url }}">Ideas</a>
+        <nav class="nav" aria-label="Main navigation">
           <div class="nav-dropdown">
             <a class="nav-dropdown-toggle" href="{{ '/about/' | relative_url }}">About Me</a>
             <div class="nav-dropdown-menu">
@@ -22,6 +20,7 @@
               <a href="{{ '/cv/' | relative_url }}">CV</a>
             </div>
           </div>
+          <a href="{{ '/ideas/' | relative_url }}">Ideas</a>
         </nav>
       </div>
     </header>
