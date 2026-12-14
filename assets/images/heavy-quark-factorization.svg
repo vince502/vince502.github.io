@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="590" viewBox="0 -110 880 590" role="img" aria-labelledby="title desc">
+  <title id="title">A J/ψ inside a jet in a proton–proton collision</title>
+  <desc id="desc">Two gluons scatter back to back. Opposite the recoil jet, the green cone shows a charm pair forming a J/ψ that decays to a positive and a negative muon, along with radiation from the parton shower.</desc>
+  <rect y="-110" width="880" height="590" fill="white"/>
+  <defs>
+    <path id="coil" d="M0 0 c12 -15 24 -15 20 0 s-14 0 -4 0"/>
+    <g id="turns">
+      <use href="#coil"/><use href="#coil" x="16"/><use href="#coil" x="32"/><use href="#coil" x="48"/>
+    </g>
+    <g id="beam" stroke="#0f766e" stroke-width="2.7" fill="none">
+      <path d="M44 240h44m-14 -7 14 7 -14 7" stroke="#23354b"/>
+      <ellipse cx="144" cy="240" rx="55" ry="37" fill="#e5f6f3"/>
+      <use href="#turns" x="199" y="240"/><use href="#turns" x="263" y="240"/>
+      <path d="M327 240h9"/>
+    </g>
+    <g id="shower" fill="#23354b">
+      <g stroke="#23354b" stroke-width="2.7" fill="none">
+        <use href="#turns" x="44"/><use href="#turns" x="108"/>
+        <path d="M172 0h8"/>
+      </g>
+      <circle cx="180" cy="0" r="4.5"/>
+    </g>
+  </defs>
+  <use href="#beam"/><use href="#beam" transform="translate(760 0) scale(-1 1)"/>
+  <path d="M494 160L683 -102Q866 -65 863 149Z" fill="#def5ee" stroke="#0f766e" stroke-width="1.8"/>
+  <path d="M486 29H552L575 50" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+  <text x="474" y="35" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#0b665e">Jet of interest</text>
+  <use href="#shower" transform="translate(380 240) rotate(-35)"/>
+  <!-- Schematic charm pair, quarkonium formation and dimuon decay. -->
+  <g fill="#23354b">
+    <path d="M527 137Q568 75 639 65Q600 126 527 137Z" fill="none" stroke="#23354b" stroke-width="3"/>
+    <path d="M-9 -6L10 0L-9 6Z" transform="translate(576 88) rotate(-33)"/>
+    <path d="M9 -6L-10 0L9 6Z" transform="translate(590 114) rotate(-33)"/>
+    <path d="M639 65L714 17" stroke="#0b665e" stroke-width="5"/>
+    <circle cx="639" cy="65" r="7" fill="#0b665e"/>
+    <path d="M761 -56L714 17L808 -4" fill="none" stroke="#23354b" stroke-width="3"/>
+    <circle cx="714" cy="17" r="4.5"/>
+    <path d="M-9 -6L10 0L-9 6Z" transform="translate(739 -22) rotate(-57)"/>
+    <path d="M9 -6L-10 0L9 6Z" transform="translate(763 6) rotate(-13)"/>
+  </g>
+  <g transform="translate(557 130)" stroke="#23354b" stroke-width="2.4" fill="none">
+    <circle r="3" fill="#23354b"/>
+    <path d="M0 0L17 3"/>
+    <use href="#turns" x="17" y="3"/><use href="#turns" x="81" y="3"/>
+    <path d="M145 3h9"/>
+  </g>
+  <g transform="translate(380 240) rotate(145)" stroke="#23354b" stroke-width="2.7" fill="none">
+    <use href="#turns" x="44"/><use href="#turns" x="108"/>
+    <path d="M172 0h8"/>
+    <path d="M180 0L320 -44Q338 0 320 44Z" fill="#e3edf6" stroke="#587793" stroke-width="1.6"/>
+    <path d="M180 0L297 -29M180 0L270 -8 315 -14M270 -8L302 -3M180 0L243 10 311 12M243 10L300 31" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <circle cx="380" cy="240" r="46" stroke="#a64a15" stroke-width="2.7" fill="#fff1df"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="31" text-anchor="middle" fill="#23354b">
+    <text x="24" y="248">p</text><text x="736" y="248">p</text>
+    <g fill="#0b665e">
+      <text x="144" y="249">g(x₁)</text><text x="616" y="249">g(x₂)</text>
+      <text x="260" y="209">x₁ P₁</text><text x="523" y="209">x₂ P₂</text>
+    </g>
+    <text x="380" y="252" font-size="42" fill="#983c10">σ</text>
+    <path d="M372 228l10 -7 9 7" stroke="#983c10" stroke-width="2.5" fill="none"/>
+    <text x="454" y="145">g</text><text x="306" y="345">g</text>
+    <text x="741" y="136">g</text>
+    <text x="548" y="69">c</text><text x="646" y="109">c</text>
+    <path stroke="#23354b" stroke-width="2" d="M639 89h16"/>
+    <text x="649" y="21" fill="#0b665e">J/ψ</text>
+    <text x="728" y="-53">μ⁻</text><text x="805" y="32">μ⁺</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" text-anchor="middle">
+    <text x="144" y="310" fill="#0b665e">Gluon PDF</text>
+    <text x="616" y="310" fill="#0b665e">Gluon PDF</text>
+    <text x="236" y="438" fill="#23354b">Recoil jet</text>
+    <text x="420" y="319" fill="#983c10">Hard scattering</text>
+  </g>
+</svg>
