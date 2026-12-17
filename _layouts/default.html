@@ -36,5 +36,9 @@
         </small>
       </div>
     </footer>
+    {% if jekyll.environment == "production" and site.goatcounter.code and site.goatcounter.code != "" %}
+      <script async data-goatcounter="https://{{ site.goatcounter.code | escape }}.goatcounter.com/count"
+              src="https://gc.zgo.at/count.js"></script>
+    {% endif %}
   </body>
 </html>

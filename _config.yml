@@ -10,6 +10,9 @@ author:
   name: "Soohwan"
   bio: "Software engineer writing about architecture, reliability, and execution."
 
+goatcounter:
+  code: "vince502" # GoatCounter account name. Leave blank to disable analytics.
+
 giscus:
   enabled: false
   repo: "soohwan/soohwan.github.io"
