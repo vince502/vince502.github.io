@@ -27,3 +27,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://vince502.github.io/sitemap.xml

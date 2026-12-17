@@ -1,21 +1,26 @@
-title: "Soohwan Tech Notes"
-description: "Technical commentary, engineering essays, and professional experience notes."
-url: "https://soohwan.github.io"
+title: "Soohwan Lee – Nuclear/Particle Physics & AI"
+description: "Soohwan Lee studies heavy quarks and hot QCD with CMS at Korea University and develops AI tools for Monte Carlo simulations in nuclear and particle physics."
+url: "https://vince502.github.io"
 baseurl: ""
 timezone: "Asia/Seoul"
 markdown: kramdown
 permalink: /:categories/:title/
 
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
 author:
-  name: "Soohwan"
-  bio: "Software engineer writing about architecture, reliability, and execution."
+  url: "https://vince502.github.io/"
+  name: "Soohwan Lee"
+  bio: "Experimental physicist at Korea University."
 
 goatcounter:
   code: "vince502" # GoatCounter account name. Leave blank to disable analytics.
 
 giscus:
   enabled: false
-  repo: "soohwan/soohwan.github.io"
+  repo: "vince502/vince502.github.io"
   repo_id: ""
   category: "General"
   category_id: ""

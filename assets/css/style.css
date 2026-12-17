@@ -54,14 +54,17 @@ body {
   gap: 0.75rem;
 }
 
-.nav a {
+.nav a,
+.nav summary {
   text-decoration: none;
   color: var(--muted);
   font-size: 0.95rem;
 }
 
 .nav a:hover,
-.nav a:focus-visible {
+.nav a:focus-visible,
+.nav summary:hover,
+.nav summary:focus-visible {
   color: var(--primary);
 }
 
@@ -73,6 +76,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  cursor: pointer;
+  list-style: none;
 }
 
 .nav-dropdown-toggle::after {
@@ -84,9 +89,7 @@ body {
   position: absolute;
   top: 100%;
   right: 0;
-  display: none;
-  min-width: 11rem;
-  margin-top: 0.2rem;
+  min-width: 8rem;
   padding: 0.45rem;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -106,9 +109,12 @@ body {
   background: color-mix(in srgb, var(--primary) 10%, white);
 }
 
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu {
-  display: block;
+.nav-dropdown-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.nav-dropdown[open] summary::after {
+  transform: rotate(180deg);
 }
 
 .content {
@@ -121,6 +127,12 @@ body {
   border: 1px solid var(--border);
   border-radius: 12px;
   margin-bottom: 0.8rem;
+}
+
+.profile-links + hr {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
 }
 
 .profile-links {
@@ -193,18 +205,31 @@ a {
     align-items: flex-start;
   }
 
-  .nav {
-    align-items: flex-start;
-  }
-
-  .nav-dropdown {
-    width: 100%;
-  }
-
   .nav-dropdown-menu {
-    position: static;
-    display: grid;
-    margin-top: 0.45rem;
-    box-shadow: none;
+    left: 0;
+    right: auto;
   }
+}
+
+.project-plot {
+  margin: 1.5rem 0;
+}
+
+.project-plot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-plot figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.content pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
 }

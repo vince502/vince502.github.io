@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "From build to physics with MCAgent"
-categories: [ideas]
+categories: [projects]
+permalink: /mcagent/from-build-to-physics/
 ---
 
 I often find myself going back to the same figure in a paper with a new Monte Carlo sample. When the simulation disagrees with the data, I want to know how much of the discrepancy I can account for by changing the generator, its version, or some of the physics settings. Sometimes I need a separate build just to make one of these comparisons. Setting up the software can get quite involved, especially when I’m working on several processes at once.
@@ -89,6 +90,6 @@ We could then use Bayesian inference to see which ranges of parameters are consi
 
 I started working on MCAgent at a hackathon with a friend of mine who’s an AI engineer. I was getting ready to graduate and my friend had other commitments, so we never got around to publishing it at the time.
 
-I’ve been using [MCAgent](https://github.com/vince502/MCAgent) in my own research, and I’m finally sharing it here.
+I’ve been using [MCAgent]({{ '/mcagent/' | relative_url }}) in my own research, and I’m finally sharing it here.
 
 Thanks for reading.

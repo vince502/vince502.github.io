@@ -3,23 +3,43 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}" />
+    <title>{% if page.title %}{{ page.title | escape }}{% unless page.project %} | {{ site.title | escape }}{% endunless %}{% else %}{{ site.title | escape }}{% endif %}</title>
+    {% seo title=false %}
+    {% if page.repository %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareSourceCode",
+      "name": {{ page.project | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "codeRepository": {{ page.repository | jsonify }},
+      "author": {"@type": "Person", "name": {{ site.author.name | jsonify }}, "url": {{ site.author.url | jsonify }}}
+    }
+    </script>
+    {% endif %}
     <meta name="robots" content="index, follow, noai, noimageai" />
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
   </head>
   <body>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
         <nav class="nav" aria-label="Main navigation">
-          <div class="nav-dropdown">
-            <a class="nav-dropdown-toggle" href="{{ '/about/' | relative_url }}">About Me</a>
+          <details class="nav-dropdown" name="main-nav">
+            <summary class="nav-dropdown-toggle">About Me</summary>
             <div class="nav-dropdown-menu">
+              <a href="{{ '/about/' | relative_url }}">Overview</a>
               <a href="{{ '/experience/' | relative_url }}">Experience</a>
               <a href="{{ '/cv/' | relative_url }}">CV</a>
             </div>
-          </div>
+          </details>
+          <details class="nav-dropdown" name="main-nav">
+            <summary class="nav-dropdown-toggle">Projects</summary>
+            <div class="nav-dropdown-menu">
+              <a href="{{ '/mcagent/' | relative_url }}">MCAgent</a>
+            </div>
+          </details>
           <a href="{{ '/ideas/' | relative_url }}">Ideas</a>
         </nav>
       </div>
